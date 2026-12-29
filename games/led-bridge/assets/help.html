@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Bridge help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Bridge help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Bridge by ear</a></li>
+</ul>
+</nav>
+<p>Contract bridge, as Fidelity's Bridge Challenger of 1979 played it, for blind and sighted players. You can play it entirely by ear. Sighted players get the machine with its blue-green letters and real cards beside it. Both play the same game by the same rules.</p>
+<p>The extended games are a duplicate match, a match against a computer table, and rubber bridge, with practice for bidding, playing and defending.</p>
+<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-bridge/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<p>This plays like the Bridge Challenger, a machine of 1979. It sat at the table and played the missing hands. Real cards lay beside it. Here it plays the three other hands and deals the cards too.</p>
+<p>First comes the auction. Type your bid as on the machine: a number, then C for clubs, D for diamonds, H for hearts, S for spades or N for no-trump, then Enter. P passes and X doubles.</p>
+<p>Then the cards are played. Type a card: its number or J, Q, K or A, 0 for the ten, then its suit, then Enter. Or go through your cards with the arrow keys and press Enter. Delete clears what you typed.</p>
+<p>If your side plays the contract and you are the declarer, you play the dummy's cards too.</p>
+<p>W reads your cards, M the dummy, I the trick on the table, B the bids, G the contract, V who is vulnerable, T the score, L what you can do, and R what happened last.</p>
+<p>Each deal has a score of its own. A game of the machine is one match with the number of deals you chose. The rules of bridge are on the help page for bridge at a table.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">1 to 7, C D H S N, Enter</th><td>Bid</td></tr>
+<tr><th scope="row">P</th><td>Pass</td></tr>
+<tr><th scope="row">X</th><td>Double or redouble</td></tr>
+<tr><th scope="row">2 to 9, 0, J Q K A, then C D H S, Enter</th><td>Play a card</td></tr>
+<tr><th scope="row">Arrow keys, Enter</th><td>Go through your cards, and play one</td></tr>
+<tr><th scope="row">Delete</th><td>Clear what you typed</td></tr>
+<tr><th scope="row">W</th><td>Your cards</td></tr>
+<tr><th scope="row">M</th><td>The dummy's cards</td></tr>
+<tr><th scope="row">I</th><td>The trick on the table</td></tr>
+<tr><th scope="row">B</th><td>The bids</td></tr>
+<tr><th scope="row">G</th><td>The contract</td></tr>
+<tr><th scope="row">V</th><td>Who is vulnerable</td></tr>
+<tr><th scope="row">T</th><td>Score</td></tr>
+<tr><th scope="row">Y</th><td>Play the last trick back</td></tr>
+<tr><th scope="row">L</th><td>What you can do now</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is original or extended.</p>
+<h3 id="the-original-game">The original game</h3>
+<p>Options:</p>
+<ul><li><strong>Computer players:</strong> easy; regular; hard. At first regular. How well they play the cards.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How long the computer waits before it plays.</li>
+<li><strong>Your seat:</strong> south; west; north; east. At first south. Where you sit.</li>
+<li><strong>Boards in a match:</strong> 1; 4; 8; 16. At first 4. How many deals a match has.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>Duplicate match:</strong> each board has its own score</li>
+<li><strong>Match against a computer table:</strong> four computer players play the same boards, and you hear the difference in IMPs</li>
+<li><strong>Rubber bridge:</strong> the old way to score, up to two games</li></ul>
+<p>Options:</p>
+<ul><li><strong>Computer players:</strong> easy; regular; hard. At first regular. How well they play the cards.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How long the computer waits before it plays.</li>
+<li><strong>Your seat:</strong> south; west; north; east. At first south. Where you sit.</li>
+<li><strong>Boards in a match:</strong> 1; 4; 8; 16. At first 4. How many deals a match has.</li>
+<li><strong>Bidding:</strong> natural; with conventions. At first with conventions. With conventions means Stayman, transfers and asking for aces. Natural means none of these.</li>
+<li><strong>When partner plays the contract:</strong> the computer plays; you play. At first the computer plays. Then your cards are the dummy. The computer can play both hands, or you can.</li>
+<li><strong>Deals:</strong> new ones; set 1; set 2; set 3. At first new ones. A set has the same boards each time, so that you can play them again.</li>
+<li><strong>Practice:</strong> Bidding practice; Play the contract; Defend.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<p>Four players, two against two: north and south, east and west. All cards are dealt, 13 each. First comes the auction, then 13 tricks.</p>
+<p>A bid says how many tricks above six your side will take, and which suit is trump. The order is clubs, diamonds, hearts, spades, no-trump. To bid 1 heart, press 1 and then H. Or go through all allowed calls with Up and Down Arrow and press Enter. P passes, X doubles or redoubles. Three passes end the auction.</p>
+<p>The side with the last bid plays the contract. The player who named that suit first is the declarer. The player to the left leads a card. Then the declarer's partner, the dummy, lays all cards on the table, and the declarer plays both hands.</p>
+<p>You must follow the suit that was led if you can. The highest trump takes the trick, or else the highest card of the suit led. The winner leads next. Left and Right Arrow go through your cards, Up and Down Arrow go to another suit, Enter plays the card.</p>
+<p>H reads your cards, D the dummy, T the trick, Y the last trick, A the auction, C the contract, S the score, L what you can play. E explains what the calls of the last round mean.</p>
+<p>In a match each board has its own score, as in duplicate bridge. A contract that is made brings its tricks, 50 more, or 300 for a game, or 500 if your side is vulnerable. A game is a contract worth 100 points. Slams bring more. Each trick missing costs 50, or 100 if vulnerable, and more if doubled.</p>
+<p>A computer table can play the same boards after you. It is one table of computer players and no real field. The difference is told in match points called IMPs.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">1 to 7, then C, D, H, S or N</th><td>Bid, for example 1 and H for one heart</td></tr>
+<tr><th scope="row">P</th><td>Pass</td></tr>
+<tr><th scope="row">X</th><td>Double or redouble</td></tr>
+<tr><th scope="row">Up and Down Arrow, Enter</th><td>In the auction: go through the calls, and make one</td></tr>
+<tr><th scope="row">Left and Right Arrow</th><td>Go through your cards</td></tr>
+<tr><th scope="row">Up and Down Arrow</th><td>Go to another suit</td></tr>
+<tr><th scope="row">Enter or Space</th><td>Play this card, or go on</td></tr>
+<tr><th scope="row">H</th><td>Your cards</td></tr>
+<tr><th scope="row">D</th><td>The dummy's cards</td></tr>
+<tr><th scope="row">A</th><td>The auction</td></tr>
+<tr><th scope="row">E</th><td>What the last calls mean</td></tr>
+<tr><th scope="row">C</th><td>The contract</td></tr>
+<tr><th scope="row">T</th><td>The trick on the table</td></tr>
+<tr><th scope="row">Y</th><td>The last trick</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr>
+<tr><th scope="row">L</th><td>The cards you can play now</td></tr>
+<tr><th scope="row">Left and Right Arrow after a hand</th><td>Go through its tricks</td></tr>
+<tr><th scope="row">B</th><td>Between boards: play this board again</td></tr></tbody></table>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options, when Game type is extended.</p>
+<ul><li><strong>Bidding practice:</strong> only auctions, and after each of your calls you hear what the computer would say and why</li>
+<li><strong>Play the contract:</strong> you are always the declarer</li>
+<li><strong>Defend:</strong> you always play against the contract</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED Bridge</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech. Then it plays like the handheld.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game.</p>
+<h2 id="by-ear">Playing LED Bridge by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>Choose Play. You hear who deals, who is vulnerable, and your 13 cards by suit. Then the others call, each from their own side: west on the left, north and you in the middle, east on the right.</li>
+<li>When you hear that it is your call, type a bid, such as 1 and H and Enter for one heart, or press P to pass.</li>
+<li>When the auction is over you hear the contract, the first card, and the dummy's cards.</li>
+<li>Go through your cards with the arrow keys. Up and Down go to another suit. Enter plays a card. L tells which cards are allowed.</li>
+<li>W reads your cards again and M the dummy. At a table these keys are H and D.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">A card</th><td>A short tap from the side of the player</td></tr>
+<tr><th scope="row">A bid</th><td>A beep from the side of the player</td></tr>
+<tr><th scope="row">A pass</th><td>A low short beep</td></tr>
+<tr><th scope="row">A double</th><td>Three quick beeps</td></tr>
+<tr><th scope="row">The contract</th><td>Two rising bells</td></tr>
+<tr><th scope="row">Dummy</th><td>A quick row of rising beeps</td></tr>
+<tr><th scope="row">Your side takes a trick</th><td>Two rising beeps</td></tr>
+<tr><th scope="row">The others take a trick</th><td>Two falling beeps</td></tr>
+<tr><th scope="row">The board is good for you</th><td>Six rising notes</td></tr>
+<tr><th scope="row">The board is bad for you</th><td>Four falling notes</td></tr>
+<tr><th scope="row">This cannot be done</th><td>Two soft notes, the last one lower</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>Nothing depends on a side, so mono and stereo tell you the same.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. No key ever has to be held down. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-bridge/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>

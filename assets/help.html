@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Card Table help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Card Table help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#the-games">The games</a></li>
+<li><a href="#how-to-use-the-table">How to use the table</a></li>
+<li><a href="#the-extended-table">The extended table</a></li>
+<li><a href="#high-scores">High scores</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#by-ear">Using LED Card Table by ear</a></li>
+</ul>
+</nav>
+<p>Twelve card games of light in one place, for blind and sighted players. Choose a game and play it, and when you leave it you are back at the table. Each game is complete, with its own menus, keys and high scores.</p>
+<p>The classic table is a short list of games. The extended table adds favorites, players, practice from all games, and games that wait while you play another one.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-card-table/releases/latest">latest release</a> and run it. You do not need Python or an administrator password, and no other game has to be installed. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
+<p><a href="#by-ear">ACCESSIBILITY.md</a> tells how to use the table by ear.</p>
+<h2 id="the-games">The games</h2>
+<table><thead><tr><th scope="col">Game</th><th scope="col">What it is about</th><th scope="col">Its own page</th></tr></thead><tbody><tr><th scope="row">Blackjack</th><td>Get closer to 21 than the dealer</td><td><a href="https://github.com/krperry/led-blackjack">led-blackjack</a></td></tr>
+<tr><th scope="row">Bridge</th><td>Bid with your partner, then take the tricks</td><td><a href="https://github.com/krperry/led-bridge">led-bridge</a></td></tr>
+<tr><th scope="row">Crazy Eights</th><td>Get rid of your cards first</td><td><a href="https://github.com/krperry/led-crazy-eights">led-crazy-eights</a></td></tr>
+<tr><th scope="row">Cribbage</th><td>Count to 15, and peg to 121</td><td><a href="https://github.com/krperry/led-cribbage">led-cribbage</a></td></tr>
+<tr><th scope="row">Gin Rummy</th><td>Make sets and runs, then knock</td><td><a href="https://github.com/krperry/led-gin-rummy">led-gin-rummy</a></td></tr>
+<tr><th scope="row">Go Fish</th><td>Ask for cards and collect books</td><td><a href="https://github.com/krperry/led-go-fish">led-go-fish</a></td></tr>
+<tr><th scope="row">Hearts</th><td>Take no hearts, or take them all</td><td><a href="https://github.com/krperry/led-hearts">led-hearts</a></td></tr>
+<tr><th scope="row">Memory Match</th><td>Find the pairs</td><td><a href="https://github.com/krperry/led-memory-match">led-memory-match</a></td></tr>
+<tr><th scope="row">Poker</th><td>Draw a better hand, and bet on it</td><td><a href="https://github.com/krperry/led-poker">led-poker</a></td></tr>
+<tr><th scope="row">Solitaire</th><td>Jump the pegs, or sort the cards</td><td><a href="https://github.com/krperry/led-solitaire">led-solitaire</a></td></tr>
+<tr><th scope="row">Spades</th><td>Bid with your partner. Spades are trumps</td><td><a href="https://github.com/krperry/led-spades">led-spades</a></td></tr>
+<tr><th scope="row">War</th><td>The higher card wins</td><td><a href="https://github.com/krperry/led-war">led-war</a></td></tr></tbody></table>
+<p>The rules and keys of a game are in its own Help menu, and on its page. If a game is missing at the table, the opening words and the page The games in Help say which.</p>
+<h2 id="how-to-use-the-table">How to use the table</h2>
+<p>Up and Down Arrow choose a game, or press the first letter of its name. Enter plays it. The game opens in a window of its own. When you leave its main menu with Escape, you are back at the table, on the same line.</p>
+<p>The game keeps what you chose in it, such as its type, also for the next time.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Up and Down Arrow, Tab</th><td>The next line</td></tr>
+<tr><th scope="row">Home and End</th><td>The first and the last line</td></tr>
+<tr><th scope="row">A letter</th><td>The next line that starts with it, in the main menu and in Practice</td></tr>
+<tr><th scope="row">Enter or Space</th><td>Play the game, or choose the line</td></tr>
+<tr><th scope="row">Right Arrow</th><td>On a game at the extended table: the page about it. Elsewhere the same as Enter.</td></tr>
+<tr><th scope="row">Left Arrow</th><td>Back</td></tr>
+<tr><th scope="row">Escape</th><td>Back. In the main menu: close the table.</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr></tbody></table>
+<p>The mouse also works, but is never needed. No key has to be held down.</p>
+<h2 id="the-extended-table">The extended table</h2>
+<p>Set Table in the main menu to extended. The menu then has more lines:</p>
+<ul><li><strong>Show:</strong> all games, favorites, recent, or one kind: casino games, games with tricks, matching games, easy games, or games for one player.</li>
+<li><strong>Practice:</strong> the practice of all games. It starts at once and changes nothing that the game has saved.</li>
+<li><strong>Player:</strong> everyone, red, yellow, green or blue.</li></ul>
+<h3 id="the-page-about-a-game">The page about a game</h3>
+<p>Right Arrow on a game opens it:</p>
+<ul><li><strong>Play</strong>, or <strong>Go on with it</strong> if it is set aside</li>
+<li><strong>Start a game:</strong> each type of the game, such as original or extended, starts at once</li>
+<li><strong>Favorite:</strong> yes or no</li>
+<li><strong>Its settings:</strong> those of the table, or its own</li>
+<li><strong>Learn its sounds:</strong> opens the game at its sound lesson</li>
+<li><strong>Last played:</strong> what you played, if you played it to the end, and when</li>
+<li><strong>Close it without going on:</strong> only for a game that is set aside. It asks first.</li></ul>
+<h3 id="put-a-game-aside">Put a game aside</h3>
+<p>Press Escape in a game and choose Put the game aside. Its window goes away and the game waits. You can play other games meanwhile. Choose it at the table to go on. It opens stopped, so nobody sees or hears a card before you are ready.</p>
+<p>A game waits only as long as the table is open. If you close the table, it asks first, because these games will end.</p>
+<h3 id="players">Players</h3>
+<p>Each player has their own settings, favorites, high scores and games set aside. So a blind and a sighted player can each have the table as they like it. Everyone is the player at the start, and shares settings and high scores with the games that you installed alone. A player is not a password: do not use it to hide something.</p>
+<h2 id="high-scores">High scores</h2>
+<p>High scores in the main menu reads those of all games for this player. To erase them, use the High scores menu of that game.</p>
+<h2 id="settings">Settings</h2>
+<p>The settings of the table are for all games: sounds, speech, speakers, volumes, brightness, high contrast and full screen. If you change one of them in a game, it changes at the table too. The settings that the game had when it ran alone are not touched.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech.</li>
+<li>Game sounds: on or off</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound</li>
+<li>Display: brightness, high contrast, full screen</li>
+<li>Opening announcement: only the table has one. The games start without theirs.</li>
+<li>Try the sound device again</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>A game whose settings are its own does not take part in this. That is for a game that should sound or look different from the others.</p>
+<p>Files are in <code>%APPDATA%\LED Card Table</code>. Those of the games for everyone are where the games themselves have them, such as <code>%APPDATA%\LED War</code>.</p>
+<h2 id="by-ear">Using LED Card Table by ear</h2>
+<p>You need no sight, no stereo and no fast speech. Everything at the table is spoken when you reach it, and nothing moves by itself.</p>
+<h3 id="the-first-time">The first time</h3>
+<ol><li>Start the table and wait for the announcer, or skip it with Control.</li>
+<li>Go down the list with Down Arrow. Each line tells the game and what it is about. Or press a letter.</li>
+<li>Press Enter. The table says Starting, and the game opens and says its own name.</li>
+<li>Each game has Help with Learn the sounds. Begin there.</li>
+<li>Press Escape in the game's main menu to come back. Two notes and the words LED Card Table tell that you are back.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<h3 id="the-sounds-of-the-table">The sounds of the table</h3>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">A game starts</th><td>Cards are shuffled and one is put down</td></tr>
+<tr><th scope="row">You are back at the table</th><td>Two bells, going down</td></tr>
+<tr><th scope="row">A game is set aside</th><td>Three soft notes, going down</td></tr>
+<tr><th scope="row">Something is wrong</th><td>Two low buzzes</td></tr>
+<tr><th scope="row">The next line, a chosen line</th><td>A short and a longer tick</td></tr></tbody></table>
+<p>Learn the sounds, in Help, plays each of them. Those of a game are in its own Help, and Right Arrow on the game at the extended table leads there too.</p>
+<h3 id="one-voice-at-a-time">One voice at a time</h3>
+<p>The table is silent while a game is open, and a game that is set aside is silent too. The table speaks again only when the game has closed or has gone aside. If two programs talk at once, please report it.</p>
+<h3 id="your-cards-stay-private">Your cards stay private</h3>
+<p>When a game is set aside, its window is hidden. When it comes back, it is stopped at its game menu, so no card is spoken or shown until you choose Go on with the game. The table itself never gets to know any cards. In games for two players at one computer, the game still asks the next player to be ready.</p>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>The table has no sounds that depend on a side. Set Speakers to mono at the table, and all games are in mono.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. All cards are called by the same names in all games, such as queen of hearts. No key ever has to be held down. This has not been tried with a Monarch, and there is no version for it: that would need its own way to start the games.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>You hear nothing in a game:</strong> open Settings at the table and look at Sounds for blind players and the volumes. They are for all games.</li>
+<li><strong>The keys do nothing:</strong> the window of the game may have lost the focus. Press Alt+Tab.</li>
+<li><strong>A game does not come back:</strong> close its window with Alt+F4. The table notices.</li>
+<li><strong>A game is missing:</strong> the page The games in Help tells which.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that the words match the menus, that nothing private leaves a game, and that the table is silent while a game runs. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display. Please report what you find at <a href="https://github.com/krperry/led-card-table/issues">the project's issues</a>.</p>
+</main>
+</body>
+</html>

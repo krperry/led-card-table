@@ -1,0 +1,5 @@
+Welcome to LED Blackjack! The pocket dealer of nineteen eighty is back. Place
+your bet, turn your cards, and get as close to twenty-one as you dare. Three
+sevens pay the most.
+
+Hit, or stand?

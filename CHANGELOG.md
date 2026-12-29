@@ -1,0 +1,18 @@
+# Changelog
+
+The version is in `table.py` and `pyproject.toml`, and a test checks that they
+match.
+
+## 1.0.0, 29 December 2026
+
+The first version. The automatic tests pass, but blind players have not tested
+it yet, and their reports are very welcome.
+
+- Twelve complete card games, from War to Bridge
+- One set of settings for all games, or own ones for a game
+- Favorites, recent games and one kind of game at a time
+- Five players, each with their own settings and scores
+- Put a game aside, play another, and go on later
+- Practice and sound lessons of all games from one menu
+- Speech through JAWS, NVDA, other screen readers or Windows
+- Open source under the MIT License
