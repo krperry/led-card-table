@@ -258,6 +258,8 @@ def play(folder: str, arguments: list[str]) -> int:
             json.dumps(describe(app_class), indent=1) + "\n",
             encoding="utf-8", newline="\n")
         return 0
+    import gamepad                       # only now, as the game may have it
+    gamepad.install(folder)
     table, wishes = NoTable(), {}
     if ADDRESS in os.environ:
         table = Client(os.environ.pop(ADDRESS),
