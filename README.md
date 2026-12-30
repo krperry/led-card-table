@@ -38,7 +38,7 @@ Windows speech if there is none.
 | Hearts | Take no hearts, or take them all | [led-hearts](https://github.com/krperry/led-hearts) |
 | Memory Match | Find the pairs | [led-memory-match](https://github.com/krperry/led-memory-match) |
 | Poker | Draw a better hand, and bet on it | [led-poker](https://github.com/krperry/led-poker) |
-| Solitaire | Jump the pegs, or sort the cards | [led-solitaire](https://github.com/krperry/led-solitaire) |
+| Solitaire | Klondike, FreeCell and Spider | [led-solitaire](https://github.com/krperry/led-solitaire) |
 | Spades | Bid with your partner. Spades are trumps | [led-spades](https://github.com/krperry/led-spades) |
 | War | The higher card wins | [led-war](https://github.com/krperry/led-war) |
 

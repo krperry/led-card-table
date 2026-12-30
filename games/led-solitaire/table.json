@@ -2,9 +2,6 @@
  "name": "LED Solitaire",
  "version": "1.0.0",
  "types": {
-  "original": [
-   "The original game"
-  ],
   "extended": [
    "Klondike",
    "Klondike, deal of the day",
@@ -18,7 +15,6 @@
   "Spider with help"
  ],
  "records": {
-  "pegs": "The original: solved in {} on the clock",
   "klondike": "Klondike: won with {} moves",
   "freecell": "FreeCell: won with {} moves",
   "spider": "Spider: won with {} moves"
