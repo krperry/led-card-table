@@ -76,8 +76,17 @@ def test_the_settings_of_the_table_count_but_are_not_saved(sit, tmp_path):
     app.set_option("Game type", "extended")
     kept = saved(tmp_path)
     assert kept["Speakers"] == "stereo" and kept["Game volume"] == "80"
-    assert kept["Opening announcement"] == "on"
+    assert "Opening announcement" not in kept    # no choice of its own
     assert kept["Game type"] == "extended"
+
+
+def test_a_game_at_the_table_has_no_choice_that_the_table_has(sit, tmp_path):
+    app = sit(settings={"Game controllers": "on",
+                        "Sounds for blind players": "on"})
+    assert app.extras_on("Game controllers")
+    app.set_option("Sounds for blind players", "off")
+    kept = saved(tmp_path)
+    assert kept["own"] == [] and "Sounds for blind players" not in kept
 
 
 def test_a_change_in_the_game_is_told_to_the_table(sit, tmp_path):

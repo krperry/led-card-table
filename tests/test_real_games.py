@@ -75,7 +75,7 @@ def test_a_real_game_starts_in_the_chosen_type(app):
     assert saved["Game type"] == "extended"
     assert saved["Extended game"] == "War of Wits"
     assert saved["Speakers"] == "stereo"
-    assert saved["Opening announcement"] == "on"
+    assert "Opening announcement" not in saved   # no choice of its own
     app.playing.process.kill()
     until(app, lambda: not app.playing)
     until(app, lambda: "War stopped" in app.spoken[-1])

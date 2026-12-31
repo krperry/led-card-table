@@ -81,7 +81,7 @@ def leave(app, code=0, *words):
 def test_the_classic_table_has_the_games_and_little_else(make):
     app = make(extended=False)
     assert app.pages[MAIN] == [*TITLES, TABLE, "High scores", "Settings",
-                               "Help"]
+                               "Help", "Check for updates"]
     app.key(pygame.K_RIGHT)              # the same as Enter here
     assert app.seats[0].folder == "led-blackjack"
     assert not app.seats[0].wishes["aside"]
@@ -89,7 +89,8 @@ def test_the_classic_table_has_the_games_and_little_else(make):
 
 def test_the_extended_table_adds_to_it(app):
     assert app.pages[MAIN] == [*TITLES, SHOW, "Practice", TABLE, PLAYER,
-                               "High scores", "Settings", "Help"]
+                               "High scores", "Settings", "Help",
+                               "Check for updates"]
     assert app.page_items()[0] == "Blackjack. Get closer to 21 than the " \
                                   "dealer"
 
@@ -188,7 +189,7 @@ def test_a_table_with_missing_games_says_so_and_works(
     app.greet(0)
     run_for(app, 0.1)
     assert f"{12 - len(here)} games missing" in app.spoken[-1]
-    assert app.pages[MAIN][:-4] == ["War"] * len(here)
+    assert app.pages[MAIN][:-5] == ["War"] * len(here)
     assert "Missing at this table: Blackjack" in " ".join(
         app.TEXTS[table.WHICH])
     for _ in app.page_items():

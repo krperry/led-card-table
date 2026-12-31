@@ -1,6 +1,7 @@
 """The table's end of a running game: its process, and words to and fro."""
 import os
 import secrets
+import signal
 import subprocess
 import sys
 import threading
@@ -8,6 +9,7 @@ from collections import deque
 from multiprocessing.connection import Listener
 from pathlib import Path
 
+import together
 from seat import ADDRESS, KEY, WORDS, give_way
 
 HERE = Path(__file__).parent
@@ -35,7 +37,9 @@ class Seat:
         # The last one tells PyInstaller that this is a new program.
         self.process = subprocess.Popen(command(folder), env={
             **os.environ, ADDRESS: str(self.listener.address),
-            KEY: key.hex(), "PYINSTALLER_RESET_ENVIRONMENT": "1"})
+            KEY: key.hex(), "PYINSTALLER_RESET_ENVIRONMENT": "1",
+            **together.pack_words(wishes.get("pack", {}),
+                                  wishes.get("reset", 0))})
         threading.Thread(target=self.listen, daemon=True).start()
 
     def listen(self) -> None:
@@ -63,6 +67,18 @@ class Seat:
 
     def poll(self) -> int | None:
         return self.process.poll()
+
+    def kill(self) -> None:
+        """It does not answer, and the player wants it closed.
+
+        From source there is another process between it and us.
+        """
+        if self.process_id:
+            try:
+                os.kill(self.process_id, signal.SIGTERM)
+            except OSError:
+                pass                     # it has gone by itself
+        self.process.kill()
 
     def send(self, *word) -> None:
         try:
