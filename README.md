@@ -63,7 +63,7 @@ The game keeps what you chose in it, such as its type, also for the next time.
 | Right Arrow | On a game at the extended table: the page about it. Elsewhere the same as Enter. |
 | Left Arrow | Back |
 | Escape | Back. In the main menu: close the table. |
-| Backspace | The last message again |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 
 The mouse also works, but is never needed. No key has to be held down.
