@@ -9,6 +9,8 @@
 | `seat.py` | runs in that process, around the game's own `App` |
 | `make_games.py` | copies the games, for the maker of the table |
 | `shell.py`, `panel.py`, `waves.py`, `tablesounds.py` | the same as in all LED games |
+| `together.py` | what the game shares with the pack: settings, reports, updates |
+| `crashlog.py`, `speech.py`, `dialog.py`, `updates.py` | the log, safe speech, questions with buttons, new versions |
 
 ## One process for each game
 

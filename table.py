@@ -33,7 +33,7 @@ WHICH = "The games"
 
 class App(Shell):
     NAME = "LED Card Table"
-    VERSION = "1.0.0"                    # keep the same as pyproject.toml
+    VERSION = "1.1.0"                    # keep the same as pyproject.toml
     PLACE = GAMES                        # where the games are
     SEAT: Callable[..., Any] = Seat      # the tests have another one
     CHANNELS = {"arcade": "Game volume", "keys": "Key volume"}

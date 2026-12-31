@@ -1,6 +1,6 @@
 [project]
 name = "led-card-table"
-version = "1.0.0"
+version = "1.1.0"
 description = "Twelve card games of light at one table, for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"

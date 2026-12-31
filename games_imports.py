@@ -45,5 +45,6 @@ import threading
 import time
 import traceback
 import types
+import urllib.error
 import urllib.request
 import webbrowser
